@@ -1,0 +1,29 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+!code/.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime caches & checkpoints
+code/.cache/
+submission-stage/
+
+# Submission archives, transcripts, and generated root CSV (per AGENTS.md / SUBMISSION.md)
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+log.txt
+output.csv
+
+# OS files
+.DS_Store
+Thumbs.db
